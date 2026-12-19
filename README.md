@@ -10,7 +10,6 @@ Choisis ta langue en haut à droite, sur la présentation ou le choix des chats.
 
 Open the release and choose the file ending in `.msi` under **Assets**. Run the installer, then open **رفاق المكتب** from your desktop or Start menu. Python and Qt are included. The installer is unsigned, so Windows may show a warning.
 
-## مين تختار اليوم؟ 🐾
 
 <table>
 <tr>
