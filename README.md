@@ -1,6 +1,10 @@
 # Cat Break · رفاق المكتب
 
-Four little cats to keep you company while you work on Windows. The app speaks Arabic.
+Four little cats to keep you company while you work on Windows. Choose **العربية · English · Français** from the top-right menu on any introduction or the cat picker. Cat Break remembers your language on this PC.
+
+Choisis ta langue en haut à droite, sur la présentation ou le choix des chats. L’application s’en souviendra.
+
+اختر لغتك من أعلى يمين شاشة التعريف بالقطط أو شاشة الاختيار. سيتذكّر التطبيق اختيارك.
 
 **[Download Cat Break for Windows x64](https://github.com/arwasiari13/Cat-Break/releases/latest)**
 
